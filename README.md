@@ -1,4 +1,4 @@
-# 🎛️ Sistem Cerdas Analisis Kualitas Udara (Kelompok 14)
+# 🎛️ Air Quality Intelligence System: Predictive Modeling & Environmental Risk Clustering
 
 Sistem informasi cerdas berbasis web yang mengintegrasikan pendekatan **Klasifikasi Terawasi (Supervised Learning)** dan **Klasterisasi Tak Terawasi (Unsupervised Learning)** untuk mendeteksi tingkat risiko bahaya polusi udara secara dinamis. Proyek ini disusun menggunakan metodologi **CRISP-DM** (*Cross-Industry Standard Process for Data Mining*) sebagai pemenuhan Tugas Akhir mata kuliah Data Mining, Program Studi S1 Sistem Informasi, Universitas Negeri Surabaya.
 
