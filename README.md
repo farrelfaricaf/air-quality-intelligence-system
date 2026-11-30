@@ -16,7 +16,7 @@ Sistem juga dilengkapi dengan kalkulasi otomatis untuk menghitung parameter polu
 
 ---
 
-## 👥 Identitas Anggota Kelompok 14
+## 👥 Identitas Anggota Kelompok
 * **Farrel Farica Firjaturazza** (NIM 24051214034) — S1 Sistem Informasi Universitas Negeri Surabaya
 * **Tata Ivanka** (NIM 24051214001) — S1 Sistem Informasi Universitas Negeri Surabaya
 
